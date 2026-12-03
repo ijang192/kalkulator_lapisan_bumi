@@ -1,4 +1,4 @@
-# [ID] Kakulator Lapisan Bumi
+# [ID] Kalkulator Lapisan Bumi
 # [EN] Earth Layer Calculator
 
 ## [ID] Lapisan Luar / Atmosfer
@@ -6,7 +6,7 @@
 ### 1976 US Standard Atmosphere
 
 ## [ID] Lapisan Dalam / Litosfer
-## [EN] Inner Layer / Litosphere
+## [EN] Inner Layer / Lithosphere
 ### PREM (Preliminary Reference Earth Model)
 
 [ID] In forms Microsoft Excel, Python and HTML with Javascript
