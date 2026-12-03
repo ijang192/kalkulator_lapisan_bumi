@@ -1,5 +1,10 @@
 # [ID] Kakulator Lapisan Bumi
 # [EN] Earth Layer Calculator
-## Lapisan Luar / Atmosfer
-1976 US Standard Atmosphere. Lapisan dalam = PREM (Preliminary Reference Earth Model)
-La
+
+## [ID] Lapisan Luar / Atmosfer
+## [EN] Outer Layer / Atmosphere
+### 1976 US Standard Atmosphere
+
+## [ID] Lapisan Dalam / Litosfer
+## [EN] Inner Layer / Litosphere
+### PREM (Preliminary Reference Earth Model)
