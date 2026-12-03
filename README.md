@@ -8,3 +8,6 @@
 ## [ID] Lapisan Dalam / Litosfer
 ## [EN] Inner Layer / Litosphere
 ### PREM (Preliminary Reference Earth Model)
+
+[ID] In forms Microsoft Excel, Python and HTML with Javascript
+[EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript
