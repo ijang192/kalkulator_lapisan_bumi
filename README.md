@@ -12,4 +12,4 @@
 #### [ID] In forms Microsoft Excel, Python and HTML with Javascript
 #### [EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript
 
-oleh Rizal Bayu Anggoro, alumni SMAN 1 Madiun dan SMPN 1 Madiun, anggota Tim Olimpiade Ilmu Kebumian Indonesia 2023
+Oleh Rizal Bayu Anggoro, alumni SMAN 1 Madiun dan SMPN 1 Madiun, anggota Tim Olimpiade Ilmu Kebumian Indonesia 2023
