@@ -13,3 +13,5 @@
 #### [EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript
 
 Oleh Rizal Bayu Anggoro, alumni SMAN 1 Madiun dan SMPN 1 Madiun, anggota Tim Olimpiade Ilmu Kebumian Indonesia 2023
+
+https://ijang192.github.io/kalkulator_lapisan_bumi
