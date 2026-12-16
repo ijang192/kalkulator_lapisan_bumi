@@ -10,10 +10,9 @@
 ### PREM (Preliminary Reference Earth Model)
 
 #### [ID] In forms Microsoft Excel, Python and HTML with Javascript
-#### [EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript
+#### [EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript  
 
-  
-`https://ijang192.github.io/kalkulator_lapisan_bumi`
+`[ijang192.github.io/kalkulator_lapisan_bumi](https://ijang192.github.io/kalkulator_lapisan_bumi)`
 
 ---
 
