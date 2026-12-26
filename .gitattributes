@@ -1,4 +1,3 @@
 # Ensure .py files are classified as Python and .rs files are classified as Rust
-*.py linguist-language=Fortran
-1976\ US\ Standard\ Atmosphere\ Rust\ EN.rs linguist-language=Rust
-1976\ US\ Standard\ Atmosphere\ Rust\ ID.rs linguist-language=Rust
+*.py linguist-language=Python
+*.rs linguist-language=Rust
