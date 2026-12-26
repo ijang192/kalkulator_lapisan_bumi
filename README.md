@@ -11,8 +11,8 @@
 
 ---
 
-#### [ID] In forms Microsoft Excel, Python and HTML with Javascript
-#### [EN] Dalam bentuk Microsoft Excel, Python dan HTML dengan Javascript  
+#### [ID] In forms Microsoft Excel, Python, HTML with Javascript, and Rust (1976 US Standard Atmosphere Calculator only)
+#### [EN] Dalam bentuk Microsoft Excel, Python, HTML dengan Javascript dan Rust (Kalkulator 1976 US Standard Atmosphere saja)
 
 ---
 
